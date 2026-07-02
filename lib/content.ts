@@ -72,7 +72,7 @@ export interface SiteContent {
 
 export const siteContent: SiteContent = {
   // [DEMO] replace with real practice name if different
-  practiceName: 'Mountain Mind Counseling',
+  practiceName: 'Juniper Mountain Counseling',
 
   // [DEMO] replace with real tagline
   tagline: 'Healing Starts Here. You\'re Not Alone.',
@@ -294,14 +294,14 @@ export const siteContent: SiteContent = {
   heroImageAlt:
     'Dr. Samuel M. Bishop, PsyD — Licensed Clinical Psychologist in Bend, Oregon',
 
-  seoTitle: 'Mountain Mind Counseling | Therapist Bend, OR',
+  seoTitle: 'Juniper Mountain Counseling | Therapist Bend, OR',
 
   seoDescription:
     'Licensed psychologist in Bend, OR. Individual therapy, EMDR, CBT, couples counseling & telehealth. Dr. Samuel M. Bishop, PsyD — new patients welcome.',
 
   // [DEMO] review keyword list with SEO strategy before launch
   seoKeywords:
-    'psychologist Bend Oregon, therapist Bend OR, mental health Bend, EMDR therapy Bend, CBT therapist Bend, anxiety treatment Bend, depression therapy Bend, PTSD treatment Bend, couples counseling Bend, telehealth therapist Oregon, Mountain Mind Counseling',
+    'psychologist Bend Oregon, therapist Bend OR, mental health Bend, EMDR therapy Bend, CBT therapist Bend, anxiety treatment Bend, depression therapy Bend, PTSD treatment Bend, couples counseling Bend, telehealth therapist Oregon, Juniper Mountain Counseling',
 
   primaryColor: '#312e81',
   secondaryColor: '#6366f1',
@@ -315,7 +315,7 @@ export const siteContent: SiteContent = {
     '@context': 'https://schema.org',
     '@type': ['MedicalOrganization', 'LocalBusiness', 'MedicalClinic'],
     // [DEMO] update all schema values before launch
-    name: 'Mountain Mind Counseling',
+    name: 'Juniper Mountain Counseling',
     description:
       'Licensed clinical psychologist in Bend, Oregon. Individual therapy, EMDR, CBT, couples counseling, family therapy, and telehealth sessions throughout Oregon.',
     url: 'https://mountainmindcounseling.com',
