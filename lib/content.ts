@@ -92,10 +92,10 @@ export const siteContent: SiteContent = {
   phone: '(541) 555-0643',
 
   // [DEMO] replace with real email address
-  email: 'hello@mountainmindcounseling.com',
+  email: 'hello@junipermountaincounseling-demo.com',
 
   // [DEMO] replace with real website URL
-  website: 'https://mountainmindcounseling.com',
+  website: 'https://junipermountaincounseling-demo.com',
 
   // [DEMO] replace with real physician name and credentials
   physicianName: 'Dr. Samuel M. Bishop',
@@ -252,7 +252,7 @@ export const siteContent: SiteContent = {
     'To provide evidence-based, stigma-free mental health care that helps every patient in Bend and beyond live with more freedom, more connection, and less suffering.',
 
   // [DEMO] replace with real patient portal URL
-  patientPortalUrl: 'https://mountainmindcounseling.com/portal',
+  patientPortalUrl: 'https://junipermountaincounseling-demo.com/portal',
 
   faq: [
     {
@@ -318,9 +318,9 @@ export const siteContent: SiteContent = {
     name: 'Juniper Mountain Counseling',
     description:
       'Licensed clinical psychologist in Bend, Oregon. Individual therapy, EMDR, CBT, couples counseling, family therapy, and telehealth sessions throughout Oregon.',
-    url: 'https://mountainmindcounseling.com',
+    url: 'https://junipermountaincounseling-demo.com',
     telephone: '(208) 555-0643',
-    email: 'hello@mountainmindcounseling.com',
+    email: 'hello@junipermountaincounseling-demo.com',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '1036 NW Wall St Suite 300',
