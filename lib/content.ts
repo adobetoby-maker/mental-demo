@@ -319,7 +319,7 @@ export const siteContent: SiteContent = {
     description:
       'Licensed clinical psychologist in Bend, Oregon. Individual therapy, EMDR, CBT, couples counseling, family therapy, and telehealth sessions throughout Oregon.',
     url: 'https://junipermountaincounseling-demo.com',
-    telephone: '(208) 555-0643',
+    telephone: '(541) 555-0643',
     email: 'hello@junipermountaincounseling-demo.com',
     address: {
       '@type': 'PostalAddress',

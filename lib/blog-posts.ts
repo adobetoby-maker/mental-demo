@@ -7,7 +7,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       'Not all anxiety is a disorder. Learn the clinical differences between normal worry and conditions like GAD, panic disorder, and social anxiety — and when professional help is warranted.',
     keyword: 'anxiety disorder treatment Boise Idaho psychologist',
-    author: 'Dr. Sarah M. Bishop, PsyD, LPC',
+    author: 'Dr. Samuel M. Bishop, PsyD, LPC',
     date: '2026-05-12',
     readTime: '8 min read',
     body: `
@@ -84,7 +84,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       'Nervous about your first therapy appointment? This guide walks you through exactly what happens during an initial session — so you can walk in prepared and leave with a plan.',
     keyword: 'first therapy session what to expect psychologist Boise',
-    author: 'Dr. Sarah M. Bishop, PsyD, LPC',
+    author: 'Dr. Samuel M. Bishop, PsyD, LPC',
     date: '2026-04-28',
     readTime: '7 min read',
     body: `
@@ -170,7 +170,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       'Cognitive Behavioral Therapy is the most extensively studied psychotherapy for depression. Here is what CBT actually involves, what the evidence shows, and who it helps most.',
     keyword: 'CBT for depression cognitive behavioral therapy Boise psychologist',
-    author: 'Dr. Sarah M. Bishop, PsyD, LPC',
+    author: 'Dr. Samuel M. Bishop, PsyD, LPC',
     date: '2026-04-07',
     readTime: '9 min read',
     body: `
